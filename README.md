@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/MuhammadSahil-Khatri/leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/MuhammadSahil-Khatri/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0443-string-compression](https://github.com/MuhammadSahil-Khatri/leetcode/tree/master/0443-string-compression) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/MuhammadSahil-Khatri/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/MuhammadSahil-Khatri/leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/MuhammadSahil-Khatri/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 ## Two Pointers
@@ -138,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/MuhammadSahil-Khatri/leetcode/tree/master/0042-trapping-rain-water) |
 | [0509-fibonacci-number](https://github.com/MuhammadSahil-Khatri/leetcode/tree/master/0509-fibonacci-number) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/MuhammadSahil-Khatri/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Recursion
 |  |
 | ------- |
@@ -234,4 +236,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/MuhammadSahil-Khatri/leetcode/tree/master/0387-first-unique-character-in-a-string) |
+## Greedy
+|  |
+| ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/MuhammadSahil-Khatri/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 <!---LeetCode Topics End-->
