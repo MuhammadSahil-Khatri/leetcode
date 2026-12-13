@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0257-binary-tree-paths](https://github.com/MuhammadSahil-Khatri/leetcode/tree/master/0257-binary-tree-paths) |
 | [0387-first-unique-character-in-a-string](https://github.com/MuhammadSahil-Khatri/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0443-string-compression](https://github.com/MuhammadSahil-Khatri/leetcode/tree/master/0443-string-compression) |
+| [1844-replace-all-digits-with-characters](https://github.com/MuhammadSahil-Khatri/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/MuhammadSahil-Khatri/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/MuhammadSahil-Khatri/leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/MuhammadSahil-Khatri/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
