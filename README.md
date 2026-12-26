@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2778-sum-of-squares-of-special-elements](https://github.com/MuhammadSahil-Khatri/leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2965-find-missing-and-repeated-values](https://github.com/MuhammadSahil-Khatri/leetcode/tree/master/2965-find-missing-and-repeated-values) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/MuhammadSahil-Khatri/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/MuhammadSahil-Khatri/leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/MuhammadSahil-Khatri/leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## String
 |  |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/MuhammadSahil-Khatri/leetcode/tree/master/0242-valid-anagram) |
 | [0628-maximum-product-of-three-numbers](https://github.com/MuhammadSahil-Khatri/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/MuhammadSahil-Khatri/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/MuhammadSahil-Khatri/leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/MuhammadSahil-Khatri/leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Math
 |  |
@@ -117,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/MuhammadSahil-Khatri/leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/MuhammadSahil-Khatri/leetcode/tree/master/3360-stone-removal-game) |
+| [3842-toggle-light-bulbs](https://github.com/MuhammadSahil-Khatri/leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/MuhammadSahil-Khatri/leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Enumeration
 |  |
@@ -158,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/MuhammadSahil-Khatri/leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [2295-replace-elements-in-an-array](https://github.com/MuhammadSahil-Khatri/leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2965-find-missing-and-repeated-values](https://github.com/MuhammadSahil-Khatri/leetcode/tree/master/2965-find-missing-and-repeated-values) |
+| [3842-toggle-light-bulbs](https://github.com/MuhammadSahil-Khatri/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
 | ------- |
